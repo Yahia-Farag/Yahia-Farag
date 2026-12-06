@@ -23,6 +23,21 @@ I am a detail-oriented **Data Analyst** focused on turning raw data into clear, 
 
 ## 🔷 Featured Projects
 
+### Retail Sales & Profitability Analytics — Commercial & Margin Intelligence
+**Tools:** Power BI · Power Query · DAX · Star Schema
+
+End-to-end retail sales and profitability BI solution analyzing 41K orders across 100 products and 24 customers. Engineered a Star Schema data model (`Fact_Sales`, `Dim_Products`, `Dim_Customers`, `Dim_Date`) with Power Query ETL transformations and an interactive 2-page executive Power BI dashboard.
+- **Business Impact:** Tracked $81.23M in total revenue and $41.88M in net profit (51.56% profit margin), pinpointing 38 low-margin products and top-performing categories and regional drivers to guide pricing and inventory strategy.
+- **Skills:** Power Query ETL, Star Schema Data Modeling, Custom DAX Measures, Executive Dashboard Design.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Yahia-Farag/Yahia-Farag/main/Retail%20Analysis.png" alt="Retail Sales & Profitability Dashboard Preview" width="700"/>
+</div>
+
+🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-Retail-Sales-Profitability-PowerBI) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTgwNzFjYzQtYzU3MS00Zjc4LTliOGYtZjg1NjY1MzdkMGVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+
+---
+
 ### TMG Real Estate Portfolio Analytics — Market & Pricing Intelligence
 **Tools:** Power BI · Power Query · DAX · Excel
 
@@ -35,21 +50,6 @@ End-to-end real estate portfolio analytics analyzing a market sample of 157 prop
 </div>
 
 🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-TMG-Real-Estate-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTA0MTIwOTUtY2ZiZi00MTQ2LTg4YTMtNGM0ZWYzOGUwNDM1IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
-
----
-
-### HR Attrition Analysis — Workforce & Root Cause Insights
-**Tools:** SQL Server (T-SQL) · Power BI · DAX
-
-Comprehensive workforce analytics project investigating employee attrition root causes, department turnover, overtime impact, and job satisfaction. Extracted and cleaned records using SQL, and engineered an interactive Power BI dashboard featuring executive KPIs.
-- **Business Impact:** Uncovered actionable insights regarding job role turnover rates and overtime impact to optimize HR retention strategies.
-- **Skills:** Advanced SQL Queries, DAX, Minimalist Dashboard Design.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-To-End-HR-Attrition-Analytics/main/HR%20Attrition%202.png" alt="HR Attrition Dashboard Preview" width="700"/>
-</div>
-
-🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-HR-Attrition-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTk5YTkzNDItZDRjMi00MWVmLTlmZDctMDE2MzUyNzcyZGMxIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
@@ -77,9 +77,4 @@ I prioritize asking the right business questions, selecting the optimal analytic
 ## 🔷 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE2IDhhNiA2IDAgMCAxIDYgNnY3aC00di03YTIgMiAwIDAgMC0yLTIgMiAyIDAgMCAwLTIgMnY3aC00di03YTYgNiAwIDAgMSA2LTZ6Ii8%2BPHJlY3Qgd2lkdGg9IjQiIGhlaWdodD0iMTIiIHg9IjIiIHk9IjkiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/YAHIAFARAG)
-[![Email](https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiB4PSIyIiB5PSI0IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA3LTguOTcgNS43YTEuOTQgMS45NCAwIDAgMS0yLjA2IDBMMiA3Ii8%2BPC9zdmc%2B)](https://mail.google.com/mail/?view=cm&fs=1&to=yahiafarag357@gmail.com)
-
----
-
-<h3 align="center"><i>Thanks for visiting my profile!</i></h3>
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,100:0D1117&height=100&section=footer" />
+[![Email](https

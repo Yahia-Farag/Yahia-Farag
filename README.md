@@ -1,11 +1,10 @@
-<img width="100%" alt="Yahia Farag - Data Analyst | Excel, SQL, Power BI, DAX, Power Query" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Excel%20%C2%B7%20SQL%20%C2%B7%20Power%20BI%20%C2%B7%20DAX%20%C2%B7%20Power%20Query&descSize=22&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Yahia Farag - Data Analyst | Excel, SQL, Power BI, DAX, Power Query, Python" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Excel%20%C2%B7%20SQL%20%C2%B7%20Power%20BI%20%C2%B7%20DAX%20%C2%B7%20Power%20Query%20%C2%B7%20Python&descSize=20&descAlignY=55&animation=fadeIn" />
 
-I am a detail-oriented **Data Analyst** focused on turning raw data into clear, actionable insights that drive business decisions. With hands-on experience as a Data Analytics Intern at NGI and a strong foundation in commerce, I specialize in the entire data lifecycle—from rigorous data cleaning and SQL transformations to advanced modeling and interactive Power BI visualizations.
+**Data Analyst** bridging business acumen with technical execution to solve operational and financial bottlenecks. Combining a Commerce background with hands-on analytics experience across healthcare, retail, and HR datasets, I build end-to-end BI solutions—from relational database design and SQL querying to star-schema data modeling and interactive dashboards in **Power BI** and **Looker Studio**.
 
-- **Current Role:** Data Analytics Intern at NGI, building enterprise-level retail dashboards.
 - **Education:** Third-year student, Faculty of Commerce at Menoufia University.
 - **Focus Areas:** Exploratory Data Analysis (EDA), KPI Tracking, Root Cause Analysis, and Business Intelligence.
-- **Currently Learning:** Expanding my analytical toolkit with **Python** for advanced data manipulation.
+- **Currently Learning:** Expanding my analytical toolkit with **Python (Pandas & NumPy)** for data manipulation and analysis.
 
 [![Portfolio](https://img.shields.io/badge/Personal_Portfolio-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPC9zdmc%2B)](https://yahia-farag.vercel.app/) &nbsp; [![View CV](https://img.shields.io/badge/VIEW_CV_PDF-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY3WiIvPjxwYXRoIGQ9Ik0xNCAydjRhMiAyIDAgMCAwIDIgMmg0Ii8%2BPHBhdGggZD0iTTEwIDlIOCIvPjxwYXRoIGQ9Ik0xNiAxM0g4Ii8%2BPHBhdGggZD0iTTE2IDE3SDgiLz48L3N2Zz4%3D)](https://github.com/Yahia-Farag/Yahia-Farag/blob/main/Yahia_Farag_Data_Analyst_CV.pdf)
 
@@ -16,10 +15,11 @@ I am a detail-oriented **Data Analyst** focused on turning raw data into clear, 
 ![DAX](https://img.shields.io/badge/DAX-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE4IDdWNWExIDEgMCAwIDAtMS0xSDYuNWEuNS41IDAgMCAwLS40LjhsNC41IDZhMiAyIDAgMCAxIDAgMi40bC00LjUgNmEuNS41IDAgMCAwIC40LjhIMTdhMSAxIDAgMCAwIDEtMXYtMiIvPjwvc3ZnPg%3D%3D)
 ![Excel](https://img.shields.io/badge/Excel-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTgiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHg9IjMiIHk9IjMiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgOWgxOCIvPjxwYXRoIGQ9Ik0zIDE1aDE4Ii8%2BPC9zdmc%2B)
 ![Power Query](https://img.shields.io/badge/Power_Query-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBvbHlnb24gcG9pbnRzPSIyMiAzIDIgMyAxMCAxMi40NiAxMCAxOSAxNCAyMSAxNCAxMi40NiAyMiAzIi8%2BPC9zdmc%2B)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iOCIvPjxwYXRoIGQ9Im0yMSAyMS00LjMtNC4zIi8%2BPC9zdmc%2B)
 ![Python](https://img.shields.io/badge/Python-0284C7?style=for-the-badge&logo=python&logoColor=white)
 
-- **Core Competencies:** Data Cleaning & Transformation, Data Modeling, Exploratory Data Analysis (EDA), Profit & Loss Analysis.
-- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Subqueries), DAX Measures, Relational Databases, Power BI Dashboard Design.
+- **Core Competencies:** Data Cleaning & Transformation, Star-Schema Data Modeling, Exploratory Data Analysis (EDA), Operational & Financial Analysis.
+- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Subqueries), DAX Measures, Relational Databases, Interactive Dashboard Design (Power BI & Looker Studio).
 
 ## 🔷 Featured Projects
 
@@ -54,11 +54,11 @@ End-to-end real estate portfolio analytics analyzing a market sample of 157 prop
 ---
 
 ### Global Layoffs Analytics — Corporate Trends & Funding
-**Tools:** SQL Server (T-SQL) · Power BI · Power Query · DAX
+**Tools:** SQL Server · Power BI · Power Query · DAX
 
-An end-to-end data auditing, T-SQL cleaning, and Power BI business intelligence project analyzing global corporate layoffs, industry trends, and funding impacts (2020–2024).
+An end-to-end data auditing, SQL cleaning, and Power BI business intelligence project analyzing global corporate layoffs, industry trends, and funding impacts (2020–2024).
 - **Business Impact:** Provided a clear macroeconomic overview of industry-specific vulnerabilities, geographic layoff distributions, and post-funding survival rates.
-- **Skills:** Data Auditing, Complex T-SQL Transformations, Advanced Power BI Visualizations.
+- **Skills:** Data Auditing, Complex SQL Transformations, Advanced Power BI Visualizations.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Yahia-Farag/Yahia-Farag/main/Layoff%20Analytics.png" alt="Global Layoffs Analytics Dashboard Preview" width="700"/>
@@ -77,4 +77,4 @@ I prioritize asking the right business questions, selecting the optimal analytic
 ## 🔷 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE2IDhhNiA2IDAgMCAxIDYgNnY3aC00di03YTIgMiAwIDAgMC0yLTIgMiAyIDAgMCAwLTIgMnY3aC00di03YTYgNiAwIDAgMSA2LTZ6Ii8%2BPHJlY3Qgd2lkdGg9IjQiIGhlaWdodD0iMTIiIHg9IjIiIHk9IjkiLz48Y2lyY2xlIGN4PSI0IiBjeT0iNCIgcj0iMiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/YAHIAFARAG)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yahiafarag357@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiB4PSIyIiB5PSI0IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA3LTguOTcgNS43YTEuOTQgMS45NCAwIDAgMS0yLjA2IDBMMiA3Ii8%2BPC9zdmc%2B)](mailto:yahiafarag357@gmail.com)

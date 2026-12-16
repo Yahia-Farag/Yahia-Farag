@@ -1,25 +1,25 @@
-<img width="100%" alt="Yahia Farag - Data Analyst | Excel, SQL, Power BI, DAX, Power Query, Python" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Excel%20%C2%B7%20SQL%20%C2%B7%20Power%20BI%20%C2%B7%20DAX%20%C2%B7%20Power%20Query%20%C2%B7%20Python&descSize=20&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Yahia Farag - Data Analyst | Analytics Engineering | SQL, Python, Power BI (DAX), ETL & Data Modeling" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Analytics%20Engineering%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Data%20Modeling%20%C2%B7%20ETL&descSize=17&descAlignY=55&animation=fadeIn" />
 
-**Data Analyst** bridging business acumen with technical execution to solve operational and financial bottlenecks. Combining a Commerce background with hands-on analytics experience across healthcare, retail, and HR datasets, I build end-to-end BI solutions—from relational database design and SQL querying to star-schema data modeling and interactive dashboards in **Power BI** and **Looker Studio**.
+**Data Analyst** specializing in **Analytics Engineering**, bridging business acumen with technical execution to solve operational and financial bottlenecks. Combining a Commerce background with hands-on experience across healthcare, retail, and HR datasets, I build end-to-end analytical solutions—from relational database design, ETL pipelines, and SQL querying to star-schema data modeling and interactive dashboards in **Power BI** and **Looker Studio**.
 
 - **Education:** Third-year student, Faculty of Commerce at Menoufia University.
-- **Focus Areas:** Exploratory Data Analysis (EDA), KPI Tracking, Root Cause Analysis, and Business Intelligence.
-- **Currently Learning:** Expanding my analytical toolkit with **Python (Pandas & NumPy)** for data manipulation and analysis.
+- **Focus Areas:** Analytics Engineering, Star-Schema Data Modeling, ETL Pipelines, Exploratory Data Analysis (EDA), and Business Intelligence.
+- **Currently Expanding:** Deepening my engineering toolkit with **Python (Pandas & NumPy)** for automated data manipulation and transformation workflows.
 
 [![Portfolio](https://img.shields.io/badge/Personal_Portfolio-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMTIgMmExNC41IDE0LjUgMCAwIDAgMCAyMCAxNC41IDE0LjUgMCAwIDAgMC0yMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwIi8%2BPC9zdmc%2B)](https://yahia-farag.vercel.app/) &nbsp; [![View CV](https://img.shields.io/badge/VIEW_CV_PDF-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY3WiIvPjxwYXRoIGQ9Ik0xNCAydjRhMiAyIDAgMCAwIDIgMmg0Ii8%2BPHBhdGggZD0iTTEwIDlIOCIvPjxwYXRoIGQ9Ik0xNiAxM0g4Ii8%2BPHBhdGggZD0iTTE2IDE3SDgiLz48L3N2Zz4%3D)](https://github.com/Yahia-Farag/Yahia-Farag/blob/main/Yahia_Farag_Data_Analyst_CV.pdf)
 
 ## 🔷 Tech Stack & Skills
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzIi8%2BPHBhdGggZD0iTTMgNVYxOUE5IDMgMCAwIDAgMjEgMTlWNSIvPjxwYXRoIGQ9Ik0zIDEyQTkgMyAwIDAgMCAyMSAxMiIvPjwvc3ZnPg%3D%3D)
+![Python](https://img.shields.io/badge/Python-0284C7?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxNmEyIDIgMCAwIDAgMiAyaDE2Ii8%2BPHBhdGggZD0iTTE4IDE3VjkiLz48cGF0aCBkPSJNMTMgMTdWNSIvPjxwYXRoIGQ9Ik04IDE3di0zIi8%2BPC9zdmc%2B)
 ![DAX](https://img.shields.io/badge/DAX-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE4IDdWNWExIDEgMCAwIDAtMS0xSDYuNWEuNS41IDAgMCAwLS40LjhsNC41IDZhMiAyIDAgMCAxIDAgMi40bC00LjUgNmEuNS41IDAgMCAwIC40LjhIMTdhMSAxIDAgMCAwIDEtMXYtMiIvPjwvc3ZnPg%3D%3D)
-![Excel](https://img.shields.io/badge/Excel-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTgiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHg9IjMiIHk9IjMiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgOWgxOCIvPjxwYXRoIGQ9Ik0zIDE1aDE4Ii8%2BPC9zdmc%2B)
 ![Power Query](https://img.shields.io/badge/Power_Query-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBvbHlnb24gcG9pbnRzPSIyMiAzIDIgMyAxMCAxMi40NiAxMCAxOSAxNCAyMSAxNCAxMi40NiAyMiAzIi8%2BPC9zdmc%2B)
+![Excel](https://img.shields.io/badge/Excel-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTgiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHg9IjMiIHk9IjMiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgOWgxOCIvPjxwYXRoIGQ9Ik0zIDE1aDE4Ii8%2BPC9zdmc%2B)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iOCIvPjxwYXRoIGQ9Im0yMSAyMS00LjMtNC4zIi8%2BPC9zdmc%2B)
-![Python](https://img.shields.io/badge/Python-0284C7?style=for-the-badge&logo=python&logoColor=white)
 
-- **Core Competencies:** Data Cleaning & Transformation, Star-Schema Data Modeling, Exploratory Data Analysis (EDA), Operational & Financial Analysis.
-- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Subqueries), DAX Measures, Relational Databases, Interactive Dashboard Design (Power BI & Looker Studio).
+- **Core Competencies:** Data Modeling (Star Schema & Relational Design), ETL & Data Transformation, Exploratory Data Analysis (EDA), Operational & Financial Analytics.
+- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Stored Procedures), Python (Pandas, NumPy), DAX Measures, Interactive Dashboard Design (Power BI & Looker Studio).
 
 ## 🔷 Featured Projects
 
@@ -70,9 +70,9 @@ An end-to-end data auditing, SQL cleaning, and Power BI business intelligence pr
 
 I believe tools are only as good as the questions they answer. My focus goes beyond writing code; it's about mastering the translation process: 
 
-> **Raw Data → Clean Data → Analysis → Insights → Business Decisions**
+> **Raw Data → Clean Data → Modeling & ETL → Insights → Business Decisions**
 
-I prioritize asking the right business questions, selecting the optimal analytical approach, and communicating findings clearly to non-technical stakeholders.
+I prioritize asking the right business questions, building reliable data models, and communicating findings clearly to non-technical stakeholders.
 
 ## 🔷 Let's Connect
 

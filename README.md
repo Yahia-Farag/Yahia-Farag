@@ -31,7 +31,7 @@ An end-to-end business intelligence project covering relational database design 
 - **Skills:** Relational Database Design, SQL Views, Star Schema Modeling, DAX Calculations, Data Storytelling.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-to-End-E-Commerce-Analytics/main/Dashboard_1.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
+  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-to-End-E-Commerce-Analytics/main/Dashboard/Dashboard_1.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
 </div>
 
 🔗 [View Project](https://github.com/Yahia-Farag/End-to-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjYyZTVhZGUtZWU5ZC00MzYyLWE3MzEtMWRjOGM2MmI2NGFmIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)

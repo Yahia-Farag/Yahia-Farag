@@ -1,4 +1,4 @@
-<img width="100%" alt="Yahia Farag - Data Analyst | Analytics Engineering | SQL, Python, Power BI (DAX), ETL & Data Modeling" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Analytics%20Engineering%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Data%20Modeling%20%C2%B7%20ETL&descSize=17&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Yahia Farag - Data Analyst | Analytics Engineering | SQL, Python, Power BI (DAX), ETL & Data Modeling" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=180&section=header&text=Yahia%20Farag&fontSize=50&fontColor=F0F6FC&fontAlignY=31&desc=Data%20Analyst%20%7C%20Analytics%20Engineering%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Data%20Modeling%20%C2%B7%20ETL&descSize=22&descAlignY=58&animation=fadeIn" />
 
 **Data Analyst** specializing in **Analytics Engineering**, bridging business acumen with technical execution to solve operational and financial bottlenecks. Combining a Commerce background with hands-on experience across healthcare, retail, and HR datasets, I build end-to-end analytical solutions—from relational database design, ETL pipelines, and SQL querying to star-schema data modeling and interactive dashboards in **Power BI** and **Looker Studio**.
 
@@ -34,7 +34,7 @@ An end-to-end business intelligence project covering relational database design 
   <img src="https://raw.githubusercontent.com/Yahia-Farag/End-to-End-E-Commerce-Analytics/main/Dashboard_1.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
 </div>
 
-🔗 [View Project](https://github.com/Yahia-Farag/End-to-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](PASTE_YOUR_POWER_BI_LINK_HERE)
+🔗 [View Project](https://github.com/Yahia-Farag/End-to-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjYyZTVhZGUtZWU5ZC00MzYyLWE3MzEtMWRjOGM2MmI2NGFmIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 

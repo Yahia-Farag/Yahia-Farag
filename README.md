@@ -46,7 +46,7 @@ End-to-end retail sales and profitability BI solution analyzing 41K orders acros
 - **Skills:** Power Query ETL, Star Schema Data Modeling, Custom DAX Measures, Executive Dashboard Design.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Yahia-Farag/Yahia-Farag/main/Retail%20Analysis.png" alt="Retail Sales & Profitability Dashboard Preview" width="700"/>
+  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-To-End-Retail-Sales-Profitability-PowerBI/main/Dashboard/Dashboard_1.png" alt="Retail Sales & Profitability Dashboard Preview" width="700"/>
 </div>
 
 🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-Retail-Sales-Profitability-PowerBI) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTgwNzFjYzQtYzU3MS00Zjc4LTliOGYtZjg1NjY1MzdkMGVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)

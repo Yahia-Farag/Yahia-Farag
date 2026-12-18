@@ -23,6 +23,21 @@
 
 ## 🔷 Featured Projects
 
+### E-Commerce End-to-End Analytics — Database Design & BI
+**Tools:** SQL Server · Power BI · Power Query · DAX
+
+An end-to-end business intelligence project covering relational database design (5 normalized tables), analytical SQL views (`vw_Sales_Details`, `vw_Order_Payments`), Star Schema data modeling, and a 2-page interactive Power BI dashboard.
+- **Business Impact:** Identified top revenue channels (Mobile App: $200K), digital payment dominance (81%+), high-margin cross-sell opportunities, and a 20% refund rate (30 orders) requiring operational review.
+- **Skills:** Relational Database Design, SQL Views, Star Schema Modeling, DAX Calculations, Data Storytelling.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-to-End-E-Commerce-Analytics/main/Dashboard_1.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
+</div>
+
+🔗 [View Project](https://github.com/Yahia-Farag/End-to-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](PASTE_YOUR_POWER_BI_LINK_HERE)
+
+---
+
 ### Retail Sales & Profitability Analytics — Commercial & Margin Intelligence
 **Tools:** Power BI · Power Query · DAX · Star Schema
 
@@ -50,21 +65,6 @@ End-to-end real estate portfolio analytics analyzing a market sample of 157 prop
 </div>
 
 🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-TMG-Real-Estate-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTA0MTIwOTUtY2ZiZi00MTQ2LTg4YTMtNGM0ZWYzOGUwNDM1IiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
-
----
-
-### Global Layoffs Analytics — Corporate Trends & Funding
-**Tools:** SQL Server · Power BI · Power Query · DAX
-
-An end-to-end data auditing, SQL cleaning, and Power BI business intelligence project analyzing global corporate layoffs, industry trends, and funding impacts (2020–2024).
-- **Business Impact:** Provided a clear macroeconomic overview of industry-specific vulnerabilities, geographic layoff distributions, and post-funding survival rates.
-- **Skills:** Data Auditing, Complex SQL Transformations, Advanced Power BI Visualizations.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Yahia-Farag/Yahia-Farag/main/Layoff%20Analytics.png" alt="Global Layoffs Analytics Dashboard Preview" width="700"/>
-</div>
-
-🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-Global-Layoffs-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiODAwMjNkNDAtM2M5Ni00ZDMwLWE1MzItZDdjMGEwNDY5ZTVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ## 🔷 My Analytical Philosophy
 

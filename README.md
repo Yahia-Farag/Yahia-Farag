@@ -18,23 +18,23 @@
 ![Excel](https://img.shields.io/badge/Excel-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTgiLz48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHg9IjMiIHk9IjMiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgOWgxOCIvPjxwYXRoIGQ9Ik0zIDE1aDE4Ii8%2BPC9zdmc%2B)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-0284C7?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iOCIvPjxwYXRoIGQ9Im0yMSAyMS00LjMtNC4zIi8%2BPC9zdmc%2B)
 
-- **Core Competencies:** Data Modeling (Star Schema & Relational Design), ETL & Data Transformation, Exploratory Data Analysis (EDA), Operational & Financial Analytics.
-- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Stored Procedures), Python (Pandas, NumPy), DAX Measures, Interactive Dashboard Design (Power BI & Looker Studio).
+- **Core Competencies:** Data Modeling (Star & Galaxy Schema, Relational Design), ETL & Data Transformation, Exploratory Data Analysis (EDA), Operational & Financial Analytics.
+- **Technical Execution:** Advanced SQL (CTEs, Window Functions, Stored Procedures), Python (Pandas, NumPy), DAX Measures (`CALCULATE`, `TREATAS`), Interactive Dashboard Design (Power BI & Looker Studio).
 
 ## 🔷 Featured Projects
 
-### E-Commerce End-to-End Analytics — Database Design & BI
-**Tools:** SQL Server · Power BI · Power Query · DAX
+### E-Commerce End-to-End Analytics (V2) — Database Design & BI
+**Tools:** SQL Server · Power BI · Power Query · DAX (`TREATAS`) · Galaxy/Star Schema
 
-An end-to-end business intelligence project covering relational database design (5 normalized tables), analytical SQL views (`vw_Sales_Details`, `vw_Order_Payments`), Star Schema data modeling, and a 2-page interactive Power BI dashboard.
-- **Business Impact:** Identified top revenue channels (Mobile App: $200K), digital payment dominance (81%+), high-margin cross-sell opportunities, and a 20% refund rate (30 orders) requiring operational review.
-- **Skills:** Relational Database Design, SQL Views, Star Schema Modeling, DAX Calculations, Data Storytelling.
+An end-to-end business intelligence project covering normalized relational database design (5 tables), Fact & Dimension SQL views (`vw_Fact_Sales`, `vw_Fact_Payments`, `vw_Dim_Customers`, `vw_Dim_Products`), **Galaxy/Star Schema** data modeling (Waterfall Layout), and a 2-page interactive Power BI dashboard with synced slicers.
+- **Business Impact:** Identified top revenue channels (Mobile App: $200K), digital payment dominance (86%+ across Wallet, Credit & Debit), high-margin cross-sell opportunities, and a 25% refund rate (30 out of 120 orders) requiring operational review.
+- **Skills:** Relational Database Design, SQL Views, Galaxy/Star Schema Modeling, Cross-Fact DAX Filtering (`TREATAS`), Data Storytelling.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-to-End-E-Commerce-Analytics/main/Dashboard/Dashboard_1.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
+  <img src="https://raw.githubusercontent.com/Yahia-Farag/End-To-End-E-Commerce-Analytics/main/Dashboard/01_Dashboard.png" alt="E-Commerce Executive Summary Dashboard Preview" width="700"/>
 </div>
 
-🔗 [View Project](https://github.com/Yahia-Farag/End-to-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjYyZTVhZGUtZWU5ZC00MzYyLWE3MzEtMWRjOGM2MmI2NGFmIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+🔗 [View Project](https://github.com/Yahia-Farag/End-To-End-E-Commerce-Analytics) &nbsp;|&nbsp; 📊 [Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjcxMDliZjgtNjJkZC00ZGJhLWFjNDMtZDg1MTRiMTEzZTNlIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
